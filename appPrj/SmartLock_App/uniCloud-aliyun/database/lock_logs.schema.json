@@ -1,0 +1,47 @@
+{
+  "bsonType": "object",
+  "required": ["method", "action"],
+  "permission": {
+    "read": true,
+    "create": true,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "记录ID，自动生成",
+      "bsonType": "string"
+    },
+    "create_time": {
+      "description": "记录时间，自动生成时间戳",
+      "bsonType": "timestamp",
+      "forceDefaultValue": {
+        "$env": "now"
+      }
+    },
+    "method": {
+      "description": "开锁方式",
+      "bsonType": "string"
+    },
+    "action": {
+      "description": "具体动作",
+      "bsonType": "string"
+    },
+    "type": {
+      "description": "消息类型（如unlock, alarm, new_fp）",
+      "bsonType": "string"
+    },
+    "unlock_id": {
+      "description": "指纹或密码的ID编号",
+      "bsonType": "int"
+    },
+    "device_time": {
+      "description": "单片机RTC时间",
+      "bsonType": "string"
+    },
+    "device_topic": {
+      "description": "设备绑定的巴法云Topic",
+      "bsonType": "string"
+    }
+  }
+}

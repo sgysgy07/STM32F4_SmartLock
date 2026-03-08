@@ -1,0 +1,30 @@
+{
+	"bsonType": "object",
+	"required": ["fp_id", "alias"],
+	"permission": {
+		"read": true,
+		"create": true,
+		"update": true,
+		"delete": true
+	},
+	"properties": {
+		"_id": {
+			"description": "ID，系统自动生成"
+		},
+		"fp_id": {
+			"bsonType": "int",
+			"title": "硬件ID",
+			"description": "单片机里存储的指纹ID或密码ID"
+		},
+		"alias": {
+			"bsonType": "string",
+			"title": "用户别名",
+			"description": "例如：爸爸的指纹、妈妈的指纹"
+		},
+		"create_date": {
+					"bsonType": "timestamp",
+					"title": "录入/命名时间",
+					"description": "记录指纹被命名的毫秒级时间戳"
+		}
+	}
+}

@@ -1,0 +1,7 @@
+{
+  "name": "bemfa_webhook",
+  "dependencies": {},
+  "extensions": {
+    "uni-cloud-jql": {}
+  }
+}
